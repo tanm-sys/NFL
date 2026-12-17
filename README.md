@@ -1,3 +1,9 @@
+![NFL Analytics Engine · Context-aware trajectory prediction](./docs/assets/readme-masthead.svg)
+
+A machine-learning project that studies player trajectories from football tracking data.
+
+---
+
 # NFL Analytics Engine: Context-Aware Trajectory Prediction.
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
